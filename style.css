@@ -1,0 +1,36 @@
+body{
+    font-size:20p;
+    font-family:Arial, Helvetica, sans-serif;
+    background-image: url(Games.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(4, 247, 211);
+}
+#Games{
+  background: linear-gradient(-45deg, #ee070f, #f19a03, #f5e504, #fe0144);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  margin: 0;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+#origin{ 
+  content: ""; 
+  position: absolute;
+  width: 100%; 
+  background: url('image.png') repeat; 
+  animation: moveStars 60s linear infinite; 
+  z-index: -1; 
+} 
+@keyframes moveStars { 
+  from { background-position: 0 0; } 
+  to { background-position: -1000px 1000px; } 
+} 
+
+ 
+
+ 
